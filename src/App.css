@@ -1,0 +1,57 @@
+.slider-container {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.slider-row {
+  display: flex;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.slider-track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  /* IMPORTANT */
+}
+
+/* Image */
+.slider-img {
+  width: 140px;
+  height: 80px;
+  border: 1px solid #ddd;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* Directions */
+.left-to-right .slider-track {
+  animation: scroll-right 30s linear infinite;
+}
+
+.right-to-left .slider-track {
+  animation: scroll-left 30s linear infinite;
+}
+
+/* Animations (ONLY ONE TIME DEFINE) */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
